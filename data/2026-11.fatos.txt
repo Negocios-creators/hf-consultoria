@@ -32,7 +32,10 @@ Cálculo positivo em negociação: L. N. Souza (Técnico(a) de enfermagem), entr
 Contrato M. A. O. Rocha (Tec. radiologia), assinado em 17/11, origem não registrada, valor R$1.224,51.
 Contrato S. F. Cruz (Enfermeira), assinado em 27/11, origem: Ad01, valor R$1.165,52.
 2 de 2 contratos listados têm valor lançado no Moskit.
-Orçamento: média R$100,76 por dia; teto diário combinado R$66 e mensal R$2.000, vale desde 07/10; 28 dos 30 dias com teto ficaram acima do teto diário; maior gasto diário R$150,96 em 25/11; o total gasto neste período sob o teto passou do teto mensal em R$1.022,84.
+Orçamento: média R$100,76 por dia; teto diário combinado R$96 e mensal R$2.900, vale desde 07/10; 21 dos 30 dias com teto ficaram acima do teto diário; maior gasto diário R$150,96 em 25/11; o total gasto neste período sob o teto passou do teto mensal em R$122,84.
+R$900 do teto mensal são só para a campanha de médicos.
+Retorno da gestora do cliente: Muitos contratos de valor pequeno estão vindo de técnicos em enfermagem. A ideia é atingir médicos e enfermeiros, que têm contratos maiores.
+Próximos passos já decididos e executados (não sugira o contrário): Campanha nova do zero, só para médicos e enfermeiros, a partir de 02/12 Página passou a levar direto para o WhatsApp, sem página de obrigado Desativada a campanha com leads que não são enfermeiros nem técnicos
 Faixa etária 35-44 recebeu 29% do gasto.
 Semana 01/11 – 01/11: R$116,03, 5 leads, CPL R$23,21, 5 perdidos entrados, 0 contratos assinados.
 Semana 02/11 – 08/11: R$697,77, 60 leads, CPL R$11,63, 64 perdidos entrados, 0 contratos assinados.
