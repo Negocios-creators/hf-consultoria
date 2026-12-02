@@ -74,8 +74,31 @@
   }
  ],
  "pagina": true,
- "publicado": "2026-12-02T13:38:10.825Z",
+ "publicado": "2026-12-02T14:12:52.310Z",
  "textoPadrao": false,
  "avisoNarrativa": null,
- "divergencias": []
+ "divergencias": [],
+ "ajustes": {
+  "retorno": "Muitos contratos de valor pequeno estão vindo de técnicos em enfermagem. A ideia é atingir médicos e enfermeiros, que têm contratos maiores.",
+  "titulo": "Próximos passos (já executados, aguardando retorno para avaliar)",
+  "pontos": [
+   {
+    "titulo": "Campanha nova, só para médicos e enfermeiros",
+    "texto": "Começamos do zero uma campanha só para médicos e enfermeiros, para rodar a partir de 02/12. O objetivo são contratos de valor maior."
+   },
+   {
+    "titulo": "Página direto para o WhatsApp",
+    "texto": "A página de captura passou a levar o lead direto para o WhatsApp, sem página de obrigado."
+   },
+   {
+    "titulo": "Campanha com leads desqualificados desativada",
+    "texto": "Desativamos a campanha que, pelo que a Tatiana mostrou, entregava leads que não são enfermeiros nem técnicos."
+   }
+  ],
+  "proximos": [
+   "Campanha nova do zero, só para médicos e enfermeiros, a partir de 02/12",
+   "Página passou a levar direto para o WhatsApp, sem página de obrigado",
+   "Desativada a campanha com leads que não são enfermeiros nem técnicos"
+  ]
+ }
 }
