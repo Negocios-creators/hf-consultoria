@@ -2,6 +2,8 @@ Semana 23/11 a 29/11 (seg a dom). Investimento Meta R$801,31; 50 leads no pixel 
 Moskit (texto da Tatiana): 60 leads; 0 cálculos positivos em negociação; 0 contratos assinados; 25 perdidos.
 Funil da HF Consultoria: lead, cálculo positivo em negociação (fase Fechamento), contrato assinado. Cálculo positivo ainda não é venda; o valor dele é o do cálculo, não receita.
 Semana anterior (16/11 – 22/11): investimento R$594,47; 40 leads Meta; CPL R$14,86; 57 leads no Moskit; 1 cálculos positivos; 1 contratos; 33 perdidos. Variação: investimento 34,8%, leads Meta 25,0%, CPL 7,8%.
+Semana 12/10 – 18/10: investido R$700,76; leads no Meta 67; CPL R$10,46; leads no Moskit 80; cálculos positivos 4; contratos assinados 0; perdidos 41.
+Semana 19/10 – 25/10: investido R$697,84; leads no Meta 55; CPL R$12,69; leads no Moskit 69; cálculos positivos 7; contratos assinados 0; perdidos 36.
 Semana 26/10 – 01/11: investido R$693,41; leads no Meta 41; CPL R$16,91; leads no Moskit 53; cálculos positivos 3; contratos assinados 1; perdidos 21.
 Semana 02/11 – 08/11: investido R$697,77; leads no Meta 60; CPL R$11,63; leads no Moskit 67; cálculos positivos 3; contratos assinados 0; perdidos 33.
 Semana 09/11 – 15/11: investido R$698,66; leads no Meta 56; CPL R$12,48; leads no Moskit 65; cálculos positivos 2; contratos assinados 0; perdidos 36.
@@ -29,4 +31,7 @@ Motivos de perda da planilha (25 linhas): Não possui restituição a receber 7 
 Perdas do criativo "Ad01": 13, principal motivo Oportunidade duplicada com 4.
 Perdas do criativo "Sem origem": 6, principal motivo Não tem interesse com 2.
 Perdas do criativo "Restituições para enfermeiros · criativo 04": 5, principal motivo Valor mínimo não atingido com 2.
-Orçamento: média R$114,47 por dia (teto diário combinado R$66, vale desde 07/10); 6 dia(s) acima do teto; maior dia R$150,96 em 25/11.
+Orçamento: média R$114,47 por dia (teto diário combinado R$96, vale desde 07/10); 6 dia(s) acima do teto; maior dia R$150,96 em 25/11.
+R$900 do teto mensal são só para a campanha de médicos.
+Retorno da gestora do cliente: Muitos contratos de valor pequeno estão vindo de técnicos em enfermagem. A ideia é atingir médicos e enfermeiros, que têm contratos maiores.
+Próximos passos já decididos e executados (não sugira o contrário): Campanha nova do zero, só para médicos e enfermeiros, a partir de 02/12 Página passou a levar direto para o WhatsApp, sem página de obrigado Desativada a campanha com leads que não são enfermeiros nem técnicos
