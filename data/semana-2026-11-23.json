@@ -1,0 +1,32 @@
+{
+ "chave": "2026-11-23",
+ "rotulo": "23/11 a 29/11",
+ "ini": "2026-11-23",
+ "fim": "2026-11-29",
+ "arquivo": "semana-2026-11-23.html",
+ "kpi": {
+  "investido": 801.31,
+  "leads": 50,
+  "cpl": 16.0262,
+  "impressoes": 26657,
+  "alcance": 20297,
+  "cliquesLink": 353,
+  "lpv": 294,
+  "moskitLeads": 60,
+  "contratos": 0,
+  "positivos": 0,
+  "valorPositivos": null,
+  "valorContratos": null,
+  "perdidos": 25,
+  "emAtendimento": 35,
+  "custoContrato": null,
+  "custoPositivo": null,
+  "conv": 0,
+  "convPositivo": 0
+ },
+ "propostas": 0,
+ "publicado": "2026-12-02T13:27:23.477Z",
+ "textoPadrao": false,
+ "avisoNarrativa": null,
+ "divergencias": []
+}
