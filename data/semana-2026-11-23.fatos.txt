@@ -25,7 +25,7 @@ Criativo "Restituições para enfermeiros · criativo 04": R$88,34, 9 leads, CPL
 Criativo "Restituição enfermeiros plantonistas · criativo 01": R$73,35, 1 leads, CPL R$73,35, CTR 1,84%.
 Criativo "Enfermeiros mais de um local plantões extras · criativo 05": R$2,51, 0 leads, CPL sem lead, CTR 7,27%.
 Dia a dia: seg 23/11 R$65,67 e 2 lead(s); ter 24/11 R$131,84 e 7 lead(s); qua 25/11 R$150,96 e 6 lead(s); qui 26/11 R$133,98 e 12 lead(s); sex 27/11 R$98,92 e 8 lead(s); sáb 28/11 R$99,14 e 8 lead(s); dom 29/11 R$120,80 e 7 lead(s).
-Motivos de perda da planilha (25 linhas): Não possui restituição a receber 7 (28%); Valor mínimo não atingido 4 (16%); Oportunidade duplicada 4 (16%); Não tem interesse 3 (12%); Sem retorno do cliente 2 (8%); Incompatível 2 (8%); Outros motivos 3 (12%). Sem chance de virar contrato (não possui restituição ou duplicado): 11.
+Motivos de perda da planilha (25 linhas): Não possui restituição a receber 7 (28%); Valor mínimo não atingido 4 (16%); Oportunidade duplicada 4 (16%); Não tem interesse 3 (12%); Parou de responder no atendimento 3 (12%); Sem retorno do cliente 2 (8%); Incompatível 2 (8%). Sem chance de virar contrato (não possui restituição ou duplicado): 11.
 Perdas do criativo "Ad01": 13, principal motivo Oportunidade duplicada com 4.
 Perdas do criativo "Sem origem": 6, principal motivo Não tem interesse com 2.
 Perdas do criativo "Restituições para enfermeiros · criativo 04": 5, principal motivo Valor mínimo não atingido com 2.
